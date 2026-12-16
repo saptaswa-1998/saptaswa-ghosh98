@@ -16,8 +16,8 @@ window.SG = {
            blurb: 'JT and 3D gravity, genus expansions, matrix integrals and two-dimensional superstrings.'},
     cft:  {name: 'Symmetries in conformal field theory', short: 'CFT symmetries', art: 'annulus',
            blurb: 'Entanglement resolved by categorical, non-invertible symmetries in rational CFTs.'},
-    lens: {name: 'Gravitational lensing', short: 'Lensing', art: 'lensing',
-           blurb: 'Analytic deflection angles, Einstein rings and caustics around black-bounce spacetimes.'}
+    /* Past topic: its papers stay in the publication list, but it is not shown as a research theme. */
+    lens: {name: 'Gravitational lensing', short: 'Gravitational lensing', hide: true}
   },
 
   papers: [

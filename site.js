@@ -67,7 +67,7 @@
   if (list) {
     let f = 'all';
     const q = $('#q'), fl = $('#filters');
-    const keys = ['all', ...Object.keys(D.themes)];
+    const keys = ['all', ...Object.keys(D.themes).filter(k => !D.themes[k].hide)];
     fl.innerHTML = keys.map(k => `<button type="button" id="f-${k}" data-f="${k}" aria-pressed="${k === f}">${k === 'all' ? 'All' : D.themes[k].short}<span>${k === 'all' ? P.length : P.filter(p => p.th === k).length}</span></button>`).join('');
     const sync = () => fl.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
     const render = () => {

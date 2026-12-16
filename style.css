@@ -116,9 +116,8 @@ svg text.t-m{fill:var(--mut)}
 .glance dd{margin:0;font:400 16px/1.45 var(--sans);overflow-wrap:anywhere}
 
 /* research cards */
-.themes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 28px;margin-top:40px}
-.theme{grid-column:span 2;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-top:1px solid var(--ink);padding-top:18px}
-.theme:nth-child(-n+2){grid-column:span 3}
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 32px;margin-top:40px}
+.theme{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border-top:1px solid var(--ink);padding-top:18px}
 .theme:hover{color:var(--ink)}
 .theme:hover h3{color:var(--rust)}
 .theme .plate{aspect-ratio:3/2;position:relative;overflow:hidden;margin-bottom:18px}
@@ -127,7 +126,6 @@ svg text.t-m{fill:var(--mut)}
 .theme h3{font-size:27px;line-height:1.15;margin-bottom:8px}
 .theme p{font-size:17px;color:var(--mut);margin-bottom:12px}
 .theme .count{margin-top:auto;font:400 13px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--rust)}
-@media(max-width:940px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}.theme,.theme:nth-child(-n+2){grid-column:auto}}
 @media(max-width:600px){.themes{grid-template-columns:minmax(0,1fr)}}
 
 /* papers */
